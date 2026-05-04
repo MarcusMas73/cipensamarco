@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CiPensaMarco Varese | Piccoli lavori e sicurezza casa</title>
+  <meta name="description" content="CiPensaMarco Varese: piccoli lavori domestici, montaggi, tapparelle, giardinaggio leggero, antifurti wireless e telecamere in provincia di Varese." />
+
+  <style>
+    :root {
+      --red: #d71920;
+      --blue: #183b63;
+      --light-blue: #eef5fb;
+      --green: #1f8f4d;
+      --dark: #050505;
+      --gray: #111111;
+      --light: #f8fafc;
+      --white: #ffffff;
+      --border: #e5e7eb;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: var(--light);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      color: var(--blue);
+      font-size: 1.15rem;
+      white-space: nowrap;
+    }
+
+    .brand-logo {
+      width: 54px;
+      height: 54px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .menu {
+       display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--blue);
+    }
+
+    .menu a {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.menu a:hover {
+  color: var(--blue);
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--blue);
+  transition: width 0.25s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+    .nav-cta {
+      background: #25D366;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+    }
+
+    .nav-cta:hover {
+      background: #1DA851;
+    }
+
+    .hero {
+      background: #f8fafc;
+      color: var(--blue);
+      padding: 54px 0 46px;
+      text-align: center;
+    }
+
+    .hero-grid {
+      display: block;
+      max-width: 980px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-logo-main {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto 18px;
+      border-radius: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.18rem;
+      color: var(--blue);
+      margin-bottom: 22px;
+      font-weight: 700;
+    }
+
+    .hero-text {
+      max-width: 860px;
+      margin: 0 auto 24px;
+      animation: softFadeUp 0.9s ease both;
+    }
+
+    .hero-line {
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      color: var(--blue);
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .hero-line.strong {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--blue);
+      color: var(--white);
+      box-shadow: var(--shadow);
+      animation: gentlePulse 2.8s ease-in-out infinite;
+      white-space: nowrap;
+    }
+
+    .hero-actions {
+      animation: softFadeUp 1s ease 0.2s both;
+    }
+
+    @keyframes softFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes gentlePulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.025);
+      }
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 5vw, 4.6rem);
+      line-height: 1.05;
+      margin-bottom: 18px;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p {
+      font-size: 1.22rem;
+      max-width: 900px;
+      color: var(--blue);
+      margin: 0 auto 28px;
+    }
+
+    .hero-actions,
+    .section-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+      border: 2px solid transparent;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-red {
+      background: var(--red);
+      color: var(--white);
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1DA851;
+    }
+
+    .btn-blue {
+      background: var(--blue);
+      color: var(--white);
+    }
+
+    .btn-blue:hover {
+      background: #122c4d;
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--blue);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .hero-card {
+      display: none;
+    }
+
+    .hero-card h2 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .hero-card li::before {
+      content: '✓';
+      color: #7ee787;
+      font-weight: 900;
+      margin-right: 8px;
+    }
+
+    section {
+      padding: 76px 0;
+    }
+
+    .section-title {
+      max-width: 760px;
+      margin-bottom: 34px;
+    }
+
+    .eyebrow {
+      color: var(--red);
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      color: var(--blue);
+      font-size: clamp(1.8rem, 3vw, 2.7rem);
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: var(--dark);
+      font-size: 1.05rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--light-blue);
+      display: grid;
+      place-items: center;
+      font-size: 1.45rem;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: var(--blue);
+      margin-bottom: 10px;
+      font-size: 1.12rem;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      color: var(--dark);
+      font-size: 0.96rem;
+    }
+
+    .notice {
+      margin-top: 24px;
+      padding: 22px 24px;
+      background: #eef5fb;
+      border: 1px solid #c7d9ec;
+      border-left: 7px solid var(--blue);
+      border-radius: var(--radius);
+      color: var(--blue);
+      font-weight: 900;
+      font-size: 1.18rem;
+      line-height: 1.45;
+    }
+
+    .pricing {
+      background: var(--white);
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .price-card {
+      position: relative;
+      background: var(--light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .price-card.featured {
+      background: var(--blue);
+      color: var(--white);
+      transform: translateY(-8px);
+    }
+
+    .price-card.featured h3,
+    .price-card.featured .price {
+      color: var(--white);
+    }
+
+    .label {
+      display: inline-block;
+      background: var(--red);
+      color: var(--white);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .price-card h3 {
+      color: var(--blue);
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      color: var(--red);
+      font-size: 2.2rem;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    .price small {
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .price-card p,
+    .price-card li {
+      color: inherit;
+      opacity: 1;
+    }
+
+    .price-card ul {
+      margin-top: 14px;
+      padding-left: 18px;
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .work-item {
+      overflow: hidden;
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .work-placeholder {
+      height: 210px;
+      background: linear-gradient(135deg, #dbeafe, #fee2e2);
+      display: grid;
+      place-items: center;
+      color: var(--blue);
+      font-weight: 900;
+      text-align: center;
+      padding: 18px;
+    }
+
+    .work-body {
+      padding: 18px;
+    }
+
+    .work-body h3 {
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+
+    .about {
+      background: var(--light-blue);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .about-box {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .trust-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .trust-item {
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      padding: 4px 0;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    .contact {
+      background: var(--blue);
+      color: var(--white);
+    }
+
+    .contact h2,
+    .contact .eyebrow {
+      color: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-info {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .contact-info p {
+      margin-bottom: 12px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .contact-info strong {
+      color: var(--white);
+    }
+
+    form {
+      background: var(--white);
+      color: var(--dark);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-weight: 800;
+      color: var(--blue);
+      font-size: 0.92rem;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+      font: inherit;
+      background: var(--light);
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .checkbox {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 0.92rem;
+      color: var(--dark);
+      margin: 16px 0;
+    }
+
+    .checkbox input {
+      width: auto;
+      margin-top: 4px;
+    }
+
+    .form-note {
+      margin-top: 12px;
+      color: var(--dark);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background: #0f253e;
+      color: rgba(255, 255, 255, 0.78);
+      padding: 26px 0;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 100;
+      background: #25d366;
+      color: var(--white);
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 1.65rem;
+      box-shadow: var(--shadow);
+      font-weight: 900;
+    }
+
+    @media (max-width: 920px) {
+      .menu {
+        display: none;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards,
+      .price-grid,
+      .work-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .price-card.featured {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 34px 0 38px;
+      }
+
+      .hero-logo-main {
+        border-radius: 10px;
+        margin-bottom: 14px;
+      }
+
+      .hero-line {
+        font-size: 1rem;
+        line-height: 1.35;
+      }
+
+      .hero-line.strong {
+        white-space: normal;
+        border-radius: 16px;
+        padding: 12px 14px;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+        max-width: 340px;
+      }
+
+      .cards,
+      .price-grid,
+      .work-grid,
+      .trust-list,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        min-height: 64px;
+      }
+
+      .brand {
+        font-size: 0.95rem;
+      }
+
+      .brand-logo {
+        width: 44px;
+        height: 44px;
+      }
+
+      .nav-cta {
+        padding: 9px 12px;
+        font-size: 0.9rem;
+      }
+
+      .notice {
+        font-size: 1.05rem;
+        padding: 18px;
+      }
+
+      section {
+        padding: 56px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="CiPensaMarco Varese">
+        <!-- Inserisci qui l'immagine ufficiale dell'omino del volantino: images/logo-omino.png -->
+        <img class="brand-logo" src="images/logo-omino.png" alt="CiPensaMarco Varese" />
+        <span>CiPensaMarco Varese</span>
+      </a>
+
+      <nav class="menu" aria-label="Menu principale">
+        <a href="#servizi">Servizi</a>
+        <a href="#sicurezza">Antifurti</a>
+        <a href="#lavori">Prima/Dopo</a>
+        <a href="#prezzi">Prezzi</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+
+      <a class="nav-cta" href="https://wa.me/393519498418" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <!-- Immagine principale del marchio: salva il file come images/Marchio.png -->
+        <img class="hero-logo-main" src="images/Marchio.png" alt="CiPensaMarco Varese - piccoli lavori, grandi soluzioni" />
+
+        <div class="hero-text">
+        <p class="hero-line">
+          "Sono mesi che tuo marito ti dice... sì sì, adesso lo faccio!!"
+        </p>
+
+        <p class="hero-line">
+          "Sono mesi che tua moglie ti dice: montami lo specchio in camera, mettimi una mensola in cucina, aggiusta la presa!!"
+        </p>
+
+        <p class="hero-line strong">
+          Chiamami, ci penso io… e se mi offri una birra dirò anche che lo hai fatto tu 😉
+        </p>
+      </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-red" href="tel:+393519498418">Chiama ora</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/393519498418" target="_blank" rel="noopener">Scrivi su WhatsApp</a>
+          <a class="btn btn-blue" href="#contatti">Richiedi preventivo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servizi">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Servizi</div>
+          <h2>Alcuni dei miei servizi… e molto altro.</h2>
+          <p>Contattami per ogni tua esigenza: troveremo insieme la soluzione più adatta.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="icon">🏠</div>
+            <h3>Casa</h3>
+            <ul>
+              <li>Aggiusto tapparelle</li>
+              <li>Montaggio mobili</li>
+              <li>Mensole, TV, lampadari</li>
+              <li>Riparazioni varie</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Piccoli interventi</h3>
+            <ul>
+              <li>Elettrico base senza certificazioni</li>
+              <li>Piccoli lavori idraulici</li>
+              <li>Sostituzioni e sistemazioni semplici</li>
+              <li>Assistenza pratica in casa</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="icon">🌿</div>
+            <h3>Giardinaggio leggero</h3>
+            <ul>
+              <li>Taglio prato</li>
+              <li>Sistemazione giardino</li>
+              <li>Pulizia aree esterne</li>
+              <li>Piccole manutenzioni</li>
+              <li>Taglio prato periodico</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="icon">🚗</div>
+            <h3>Extra</h3>
+            <ul>
+              <li>Piccoli trasporti</li>
+              <li>Consegne</li>
+              <li>Svuoto cantine e soffitte</li>
+              <li>Passaggi e servizi leggeri</li>
+                      </ul>
+            <p style="margin-top:10px; font-size:0.92rem; color:#111;">
+              Hai un’attività e ti serve anche un sito Web semplice? Posso aiutarti.
+            </p>
+          </article>
+        </div>
+
+        <div class="notice">
+          Non effettuo traslochi completi né verniciature di grandi dimensioni.
+        </div>
+      </div>
+    </section>
+
+    <section id="sicurezza" class="pricing">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Antifurti e telecamere</div>
+          <h2>Kit sicurezza casa a prezzo chiaro.</h2>
+          <p>
+            Sistemi wireless gestibili da smartphone, senza lavori invasivi. I prezzi sono indicativi
+            e possono variare in base alla casa, al numero di sensori e alla configurazione richiesta.
+          </p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card">
+            <span class="label">Base</span>
+            <h3>Protezione essenziale</h3>
+            <div class="price">da 590€ <small>installato</small></div>
+            <p>Soluzione semplice per appartamenti o piccole abitazioni.</p>
+            <ul>
+              <li>Centrale wireless</li>
+              <li>4 sensori porta/finestra</li>
+              <li>1 sensore movimento</li>
+              <li>1 telecomando</li>
+              <li>Gestione da smartphone</li>
+              <li>Configurazione inclusa</li>
+            </ul>
+          </article>
+
+          <article class="price-card featured">
+            <span class="label">Consigliato</span>
+            <h3>Casa protetta</h3>
+            <div class="price">da 890€ <small>installato</small></div>
+            <p>Il pacchetto più equilibrato per proteggere porte, finestre e zone principali.</p>
+            <ul>
+              <li>Centrale wireless</li>
+              <li>8 sensori porta/finestra</li>
+              <li>2 sensori movimento</li>
+              <li>2 telecomandi</li>
+              <li>Sirena e app configurata</li>
+            </ul>
+          </article>
+
+          <article class="price-card">
+            <span class="label">Completo</span>
+            <h3>Protezione totale</h3>
+            <div class="price">da 1.290€ <small>installato</small></div>
+            <p>Per case più grandi o richieste con più punti da proteggere.</p>
+            <ul>
+              <li>Centrale wireless</li>
+              <li>12 sensori porta/finestra</li>
+              <li>4 sensori movimento</li>
+              <li>4 telecomandi</li>
+              <li>Sirena esterna</li>
+              <li>Telecamere abbinabili su richiesta</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="lavori">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Prima / Dopo</div>
+          <h2>Lavori fatti, risultati visibili.</h2>
+          <p>Qui potrai inserire foto reali dei lavori eseguiti, con una breve descrizione.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-item">
+            <div class="work-placeholder">Foto prima / dopo<br />Tapparella</div>
+            <div class="work-body">
+              <h3>Tapparella bloccata</h3>
+              <p>Ripristino funzionamento e controllo meccanismo.</p>
+            </div>
+          </article>
+
+          <article class="work-item">
+            <div class="work-placeholder">Foto prima / dopo<br />Installazione TV</div>
+            <div class="work-body">
+              <h3>Installazione TV a parete</h3>
+              <p>Montaggio supporto, fissaggio e sistemazione cavi.</p>
+            </div>
+          </article>
+
+          <article class="work-item">
+            <div class="work-placeholder">Foto prima / dopo<br />Telecamere</div>
+            <div class="work-body">
+              <h3>Telecamere e antifurto</h3>
+              <p>Installazione sistema wireless e configurazione app.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prezzi" class="pricing">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Listino</div>
+          <h2>Prezzi semplici e trasparenti.</h2>
+          <p>Ogni lavoro viene valutato prima dell’intervento. Nessuna sorpresa.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="icon">💶</div>
+            <h3>Uscita base</h3>
+            <p><strong>50€</strong></p>
+            <p>Include il primo intervento breve o la valutazione sul posto.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">⏱️</div>
+            <h3>Ora aggiuntiva</h3>
+            <p><strong>45€</strong></p>
+            <p>Applicata per ogni ora o frazione di ora aggiuntiva.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🔐</div>
+            <h3>Sicurezza casa</h3>
+            <p><strong>Preventivo dedicato</strong></p>
+            <p>Kit antifurti, telecamere e configurazione completa.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🌿</div>
+            <h3>Taglio prato periodico</h3>
+            <p><strong>Da valutare sul posto</strong></p>
+            <p>Possibili interventi singoli o programmati. Il prezzo dipende da superficie, accesso e frequenza.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🧾</div>
+            <h3>Materiali</h3>
+            <p><strong>Da concordare</strong></p>
+            <p>Materiali esclusi salvo diversa indicazione nel preventivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="chi-sono">
+      <div class="container about-grid">
+        <div class="section-title">
+          <div class="eyebrow">Chi sono</div>
+          <h2>Un tecnico di fiducia per le piccole esigenze di casa.</h2>
+          <p>
+            Mi chiamo Marco e mi occupo di piccoli lavori domestici, installazioni e soluzioni pratiche
+            per la casa. Lavoro in provincia di Varese con serietà, puntualità e massima discrezione.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <div class="eyebrow">Il mio approccio</div>
+                <p>Il mio approccio si basa su: <strong>Serietà, Discrezione, Puntualità, Prezzi chiari. </strong></p>
+          <p>
+            Ascolto il problema, propongo la soluzione più adatta e concordo il costo prima di procedere.
+            L’obiettivo è risolvere in modo semplice, pulito e senza complicazioni.
+          </p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contatti" class="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="eyebrow">Contatti</div>
+          <h2>Raccontami cosa ti serve.</h2>
+          <p>
+            Compila il modulo oppure scrivimi direttamente su WhatsApp. Se puoi, allega o invia anche qualche foto:
+            mi aiuterà a capire meglio il lavoro.
+          </p>
+
+          <div class="contact-info">
+            <p><strong>Telefono / WhatsApp:</strong><br /><a href="tel:+393519498418">351 949 8418</a></p>
+            <p><strong>Email:</strong><br /><a href="mailto:cipensamarcovarese@gmail.com">cipensamarcovarese@gmail.com</a></p>
+            <p><strong>Zona:</strong><br />Provincia di Varese</p>
+            <p><strong>Nota:</strong><br />Salva questo numero: prima o poi ti servirò 😉</p>
+          </div>
+        </div>
+
+        <!--
+          Versione iniziale del form.
+          Quando lo pubblicherai su Aruba, potremo collegarlo a un file PHP tipo: action="salva-richiesta.php"
+          Il PHP potrà inviare una mail e salvare i dati in MySQL.
+        -->
+        <form action="#" method="post" enctype="multipart/form-data">
+          <div class="form-grid">
+            <div class="field">
+              <label for="nome">Nome e cognome</label>
+              <input type="text" id="nome" name="nome" placeholder="Es. Mario Rossi" required />
+            </div>
+
+            <div class="field">
+              <label for="telefono">Telefono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="Es. 333 1234567" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="nome@email.it" />
+            </div>
+
+            <div class="field">
+              <label for="comune">Comune</label>
+              <input type="text" id="comune" name="comune" placeholder="Es. Varese" required />
+            </div>
+
+            <div class="field full">
+              <label for="tipo-lavoro">Tipo di lavoro</label>
+              <select id="tipo-lavoro" name="tipo_lavoro" required>
+                <option value="">Seleziona...</option>
+                <option>Casa / riparazioni</option>
+                <option>Tapparelle</option>
+                <option>Montaggio mobili</option>
+                <option>Piccoli interventi elettrici</option>
+                <option>Piccoli lavori idraulici</option>
+                <option>Giardinaggio leggero</option>
+                <option>Antifurto wireless</option>
+                <option>Telecamere</option>
+                <option>Piccolo trasporto / extra</option>
+                <option>Altro</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="descrizione">Descrizione richiesta</label>
+              <textarea id="descrizione" name="descrizione" placeholder="Descrivi brevemente cosa ti serve..." required></textarea>
+            </div>
+
+            <div class="field full">
+              <label for="foto">Allega foto, se disponibile</label>
+              <input type="file" id="foto" name="foto" accept="image/*" />
+            </div>
+
+            <div class="field full">
+              <label for="preferenza">Preferenza contatto</label>
+              <select id="preferenza" name="preferenza_contatto">
+                <option>WhatsApp</option>
+                <option>Telefono</option>
+                <option>Email</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="checkbox">
+            <input type="checkbox" name="privacy" required />
+            <span>Acconsento al trattamento dei dati personali per essere ricontattato in merito alla richiesta inviata.</span>
+          </label>
+
+          <button class="btn btn-red" type="submit">Invia richiesta</button>
+          <p class="form-note">
+            Demo: il modulo è già predisposto. Per salvare i dati clienti servirà collegarlo a PHP/MySQL su Aruba.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 CiPensaMarco Varese • Piccoli lavori e sicurezza casa • Provincia di Varese
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/393519498418" target="_blank" rel="noopener" aria-label="Scrivi su WhatsApp">💬</a>
+</body>
+</html>
